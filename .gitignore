@@ -1,0 +1,9 @@
+.claude/
+artifacts/*
+!artifacts/.gitkeep
+**/bin/
+**/obj/
+*.user
+*.suo
+TestResults/
+coverage/

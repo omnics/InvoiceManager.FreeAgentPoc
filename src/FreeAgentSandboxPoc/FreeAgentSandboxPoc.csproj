@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <UserSecretsId>InvoiceManager-FreeAgentSandboxPoc-019fc89d</UserSecretsId>
+    <RootNamespace>FreeAgentSandboxPoc</RootNamespace>
+  </PropertyGroup>
+</Project>
